@@ -5,7 +5,7 @@
 | ФИО | Группа | Аудитория |
 | :--- | :---: | ---: |
 |Семенов Иван Данилович | ИВТ-26-1 | 432 |
-|<u>Иванов Иван Иванович<u/> | **отчислен из-за пропусков** | 430 |
+|<u>Иванов Иван Иванович</u> | **отчислен из-за пропусков** | 430 |
 ```cpp
 #include<iostream>
 
@@ -15,4 +15,5 @@ int main(int argc, char *argv[]) {
     return 0;
 }
 ```
-![Google](https://storage.googleapis.com/gd-prod/images/a910d418-7123-4bc4-aa3b-ef7e25e74ae6.faa49ab5e1fff880.webp)
+![Google](https://pngimg.com/uploads/google/google_PNG19644.png)
+
